@@ -14,6 +14,10 @@ On Page/Blog Post edit choose Macro _Group Mentions_. In opened window enter gro
 <center><img src="groupmentions1.png"/></center>
 <center>Pic 1</center>
 
-On a list view screen a _Copy To Clipboard_ looks like in the following picture (see, **Pic 5**).
-<center><img src="copy_5.png"/></center>
-<center>Pic 5</center>
+On Page/Blog Post view you will see the next picture (see, **Pic 2**).
+<center><img src="groupmentions2.png"/></center>
+<center>Pic 2</center>
+
+The mentioned users will receive notifications like regular mentions (see, **Pic 3**).
+<center><img src="groupmentions3.png"/></center>
+<center>Pic 3</center>
