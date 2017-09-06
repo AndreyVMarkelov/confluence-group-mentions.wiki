@@ -10,9 +10,9 @@ Alternatively, you can start from the Atlassian Marketplace page of [Group Menti
 
 **1.** Working with the Macro.
 
-On view screen a _Copy To Clipboard_ looks like in the following picture (see, **Pic 4**).
-<center><img src="copy_4.png"/></center>
-<center>Pic 4</center>
+On Page/Blog Post edit choose Macro _Group Mentions_. In opened window enter group name like in the following picture (see, **Pic 1**).
+<center><img src="groupmentions1.png"/></center>
+<center>Pic 1</center>
 
 On a list view screen a _Copy To Clipboard_ looks like in the following picture (see, **Pic 5**).
 <center><img src="copy_5.png"/></center>
